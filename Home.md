@@ -1,1 +1,1 @@
-Welcome to the Piano wiki!
+![](http://media1.santabanta.com/full1/Nature/Flowers/flowers-165a.jpg)
